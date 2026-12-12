@@ -1,4 +1,4 @@
-# Device Health Agent on mimOE
+# Edge Device Health Agent
 
 Ask questions about the device you are on and get answers from a model running locally in mimOE.
 
