@@ -4,7 +4,7 @@ Ask questions about the device you are on and get answers from a model running l
 
 This agent reads live CPU, memory, disk, uptime and battery values, lists the programs using the most memory, and looks
 up fixes in a local runbook. It talks only to mimOE's local OpenAI-compatible inference endpoint, so questions, device
-readings and answers stay on the device.
+readings and answers stay on the device. It also works with Wi-Fi turned off.
 
 ![The agent answering in a terminal](docs/agent-chat.png)
 
